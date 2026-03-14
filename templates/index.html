@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Análise KEGG</title>
+</head>
+<body>
+
+<h2>Upload do arquivo XLSX</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="arquivo" required>
+    <button type="submit">Analisar</button>
+</form>
+
+<hr>
+
+{% if tabela_ec %}
+<h3>Contagem EC</h3>
+{{ tabela_ec | safe }}
+{% endif %}
+
+{% if tabela_ko %}
+<h3>Contagem KO</h3>
+{{ tabela_ko | safe }}
+{% endif %}
+
+</body>
+</html>
